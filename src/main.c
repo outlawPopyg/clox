@@ -94,7 +94,7 @@ int main(int argc, const char *argv[]) {
 //              "  }\n"
 //              "}\n"
 //              "\n"
-//              "var scone = Scone();\n"
+//              "var scone = Scone(); \n"
 //              "scone.topping(\"berries\", \"cream\");");
 
 
